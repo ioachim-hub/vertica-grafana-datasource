@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.2.11 (2026-12-16)
+
+- Based on upstream Vertica datasource `v3.2.1`.
+- Upgrade `google.golang.org/grpc` to v1.85.1 (memory kept by rejected RPCs).
+- Upgrade the OpenTelemetry modules to v1.48.0, `jaegerremote` to v0.39.0 (memory exhaustion from oversized sampling responses) and `otelhttptrace` to v0.73.0 (sensitive response headers in spans).
+
 ## 3.2.10 (2026-12-16)
 
 - Based on upstream Vertica datasource `v3.2.1`.
