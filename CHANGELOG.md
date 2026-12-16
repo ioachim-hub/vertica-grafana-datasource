@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.2.10 (2026-12-16)
+
+- Based on upstream Vertica datasource `v3.2.1`.
+- Upgrade the bundled `semver` to fix CVE-2026-137201 (quadratic CPU when parsing version ranges). The plugin only compares Grafana's own version, so it was not exposed. `semver` is now a declared dependency instead of one picked up from build tools.
+
 ## 3.2.9 (2026-12-09)
 
 - Based on upstream Vertica datasource `v3.2.1`.

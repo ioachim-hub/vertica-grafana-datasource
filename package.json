@@ -1,6 +1,6 @@
 {
   "name": "vertica-grafana-plugin",
-  "version": "3.2.9",
+  "version": "3.2.10",
   "description": "Data source for Vertica and compatible databases",
   "scripts": {
     "build": "webpack -c ./webpack.config.ts --env production",
@@ -80,6 +80,7 @@
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "react-use": "17.6.1",
+    "semver": "^7.8.6",
     "tslib": "2.8.1",
     "yarn": "^1.22.19"
   },
